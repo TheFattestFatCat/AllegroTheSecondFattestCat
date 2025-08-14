@@ -1,0 +1,22 @@
+#ozadje {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background: rgba(0,0,0,0.5);
+  z-index: 900;
+}
+
+<div id="ozadje"></div>
+
+
+//java script//
+document.getElementById('odpriPrikaz').onclick = function() {
+  document.getElementById('prikaz').style.display = 'block';
+  document.getElementById('ozadje').style.display = 'block'; // če uporabljaš zatemnitev
+};
+
+document.getElementById('zapriPrikaz').onclick = function() {
+  document.getElementById('prikaz').style.display = 'none';
+  document.getElementById('ozadje').style.display = 'none'; // če uporabljaš zatemnitev
+};
